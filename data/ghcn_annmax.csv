@@ -1,0 +1,241 @@
+site,year,annmax_mm,wet_season_days,complete
+El Fasher,1981,39.2,153.0,True
+El Fasher,1982,29.8,153.0,True
+El Fasher,1983,18.9,153.0,True
+El Fasher,1984,21.9,153.0,True
+El Fasher,1985,40.0,153.0,True
+El Fasher,1986,28.2,153.0,True
+El Fasher,1987,77.0,153.0,True
+El Fasher,1989,0.0,,False
+El Fasher,1990,29.0,17.0,False
+El Fasher,1991,62.0,1.0,False
+El Fasher,1992,62.0,7.0,False
+El Fasher,1993,62.0,,False
+El Fasher,1994,99.1,25.0,False
+El Fasher,1997,59.9,1.0,False
+El Fasher,1998,21.1,25.0,False
+El Fasher,1999,0.0,2.0,False
+El Fasher,2000,172.2,22.0,False
+El Fasher,2001,72.1,13.0,False
+El Fasher,2002,72.1,6.0,False
+El Fasher,2003,72.1,1.0,False
+El Fasher,2004,0.0,1.0,False
+El Fasher,2005,179.3,6.0,False
+El Fasher,2006,179.3,3.0,False
+El Fasher,2007,62.2,4.0,False
+El Fasher,2008,2.0,3.0,False
+El Fasher,2009,3.0,2.0,False
+El Fasher,2010,3.0,1.0,False
+El Fasher,2013,19.1,8.0,False
+El Geneina,1981,0.0,6.0,False
+El Geneina,1988,39.1,7.0,False
+El Geneina,1989,15.0,2.0,False
+El Geneina,1990,49.0,7.0,False
+El Geneina,1991,46.0,1.0,False
+El Geneina,1995,0.0,1.0,False
+El Geneina,1997,0.0,1.0,False
+El Geneina,1998,0.0,1.0,False
+El Geneina,1999,0.5,1.0,False
+El Geneina,2000,72.1,8.0,False
+El Geneina,2001,72.1,32.0,False
+El Geneina,2002,179.6,16.0,False
+El Geneina,2003,72.1,3.0,False
+El Geneina,2005,62.2,11.0,False
+El Geneina,2006,62.2,4.0,False
+El Geneina,2007,15.0,4.0,False
+El Geneina,2009,37.1,6.0,False
+El Geneina,2013,13.0,2.0,False
+El Obeid,1981,42.3,153.0,True
+El Obeid,1982,49.8,153.0,True
+El Obeid,1983,65.0,152.0,True
+El Obeid,1984,46.0,153.0,True
+El Obeid,1985,33.2,153.0,True
+El Obeid,1986,49.0,153.0,True
+El Obeid,1987,47.3,153.0,True
+El Obeid,1988,11.9,20.0,False
+El Obeid,1989,69.1,32.0,False
+El Obeid,1990,24.9,31.0,False
+El Obeid,1991,31.0,21.0,False
+El Obeid,1992,71.1,44.0,False
+El Obeid,1993,20.1,2.0,False
+El Obeid,1994,41.9,21.0,False
+El Obeid,1995,2.0,1.0,False
+El Obeid,1997,0.0,2.0,False
+El Obeid,1998,64.0,39.0,False
+El Obeid,1999,26.9,16.0,False
+El Obeid,2000,27.9,15.0,False
+El Obeid,2001,72.1,23.0,False
+El Obeid,2002,72.1,11.0,False
+El Obeid,2003,136.1,25.0,False
+El Obeid,2004,172.2,23.0,False
+El Obeid,2005,72.1,24.0,False
+El Obeid,2006,150.4,26.0,False
+El Obeid,2007,83.1,24.0,False
+El Obeid,2008,54.1,19.0,False
+El Obeid,2009,72.1,22.0,False
+El Obeid,2010,55.9,14.0,False
+El Obeid,2011,62.2,9.0,False
+El Obeid,2012,87.9,2.0,False
+El Obeid,2013,21.1,13.0,False
+El Obeid,2014,62.2,,False
+El Obeid,2018,13.0,4.0,False
+Gedaref,1981,40.9,47.0,False
+Gedaref,1982,72.9,5.0,False
+Gedaref,1983,10.9,9.0,False
+Gedaref,1986,0.0,1.0,False
+Gedaref,1987,0.0,,False
+Gedaref,1988,46.0,12.0,False
+Gedaref,1989,71.9,54.0,False
+Gedaref,1990,194.1,43.0,False
+Gedaref,1991,34.0,45.0,False
+Gedaref,1992,51.1,63.0,False
+Gedaref,1993,6.1,3.0,False
+Gedaref,1994,132.1,41.0,False
+Gedaref,1995,47.0,14.0,False
+Gedaref,1997,59.9,2.0,False
+Gedaref,1998,49.0,54.0,False
+Gedaref,1999,7.1,15.0,False
+Gedaref,2000,32.0,33.0,False
+Gedaref,2001,62.2,48.0,False
+Gedaref,2002,132.1,15.0,False
+Gedaref,2003,70.1,22.0,False
+Gedaref,2004,132.1,27.0,False
+Gedaref,2005,350.3,31.0,False
+Gedaref,2006,132.1,38.0,False
+Gedaref,2007,10.9,31.0,False
+Gedaref,2008,43.9,28.0,False
+Gedaref,2009,48.0,33.0,False
+Gedaref,2010,38.1,18.0,False
+Gedaref,2011,200.9,9.0,False
+Gedaref,2012,41.9,8.0,False
+Gedaref,2013,132.1,13.0,False
+Gedaref,2014,0.0,,False
+Kassala,1981,36.0,153.0,True
+Kassala,1982,30.0,153.0,True
+Kassala,1983,105.0,153.0,True
+Kassala,1984,41.0,153.0,True
+Kassala,1985,29.0,153.0,True
+Kassala,1986,52.0,153.0,True
+Kassala,1987,90.0,146.0,True
+Kassala,1988,58.0,150.0,True
+Kassala,1989,39.0,153.0,True
+Kassala,1990,29.0,153.0,True
+Kassala,1991,7.1,25.0,False
+Kassala,1992,37.1,39.0,False
+Kassala,1993,7.1,,False
+Kassala,1994,181.1,13.0,False
+Kassala,1995,59.9,,False
+Kassala,1996,0.0,,False
+Kassala,1997,4.1,2.0,False
+Kassala,1998,39.9,38.0,False
+Kassala,1999,59.9,18.0,False
+Kassala,2000,62.2,14.0,False
+Kassala,2001,72.1,26.0,False
+Kassala,2002,70.1,7.0,False
+Kassala,2003,72.1,25.0,False
+Kassala,2004,132.1,33.0,False
+Kassala,2005,132.1,13.0,False
+Kassala,2006,361.2,8.0,False
+Kassala,2007,145.0,4.0,False
+Kassala,2008,5.1,1.0,False
+Kassala,2009,62.2,6.0,False
+Kassala,2010,5.1,3.0,False
+Kassala,2011,72.1,1.0,False
+Kassala,2012,0.0,2.0,False
+Kassala,2013,33.0,10.0,False
+Kassala,2014,59.9,1.0,False
+Khartoum,1981,44.5,153.0,True
+Khartoum,1982,24.7,153.0,True
+Khartoum,1983,27.5,153.0,True
+Khartoum,1984,3.3,153.0,True
+Khartoum,1985,16.4,153.0,True
+Khartoum,1986,13.3,153.0,True
+Khartoum,1987,35.0,148.0,True
+Khartoum,1988,37.1,22.0,False
+Khartoum,1989,10.9,45.0,False
+Khartoum,1990,59.9,53.0,False
+Khartoum,1991,62.0,56.0,False
+Khartoum,1992,70.1,59.0,False
+Khartoum,1993,62.0,2.0,False
+Khartoum,1994,61.0,69.0,False
+Khartoum,1995,4.1,16.0,False
+Khartoum,1996,9.9,3.0,False
+Khartoum,1997,9.9,25.0,False
+Khartoum,1998,43.9,96.0,False
+Khartoum,1999,26.9,25.0,False
+Khartoum,2000,72.1,25.0,False
+Khartoum,2001,72.1,42.0,False
+Khartoum,2002,132.1,25.0,False
+Khartoum,2003,136.1,40.0,False
+Khartoum,2004,72.1,31.0,False
+Khartoum,2005,180.6,31.0,False
+Khartoum,2006,132.1,24.0,False
+Khartoum,2007,132.1,21.0,False
+Khartoum,2008,59.9,16.0,False
+Khartoum,2009,32.0,19.0,False
+Khartoum,2010,132.1,18.0,False
+Khartoum,2011,62.2,10.0,False
+Khartoum,2012,74.9,13.0,False
+Khartoum,2013,16.0,14.0,False
+Khartoum,2014,7.1,4.0,False
+Khartoum,2015,0.0,1.0,False
+Khartoum,2018,2.0,3.0,False
+Nyala,1981,73.0,153.0,True
+Nyala,1982,62.0,153.0,True
+Nyala,1983,65.0,153.0,True
+Nyala,1984,33.0,153.0,True
+Nyala,1985,35.0,153.0,True
+Nyala,1986,28.0,134.0,False
+Nyala,1987,46.0,145.0,True
+Nyala,1988,89.0,151.0,True
+Nyala,1989,40.0,153.0,True
+Nyala,1990,36.0,152.0,True
+Nyala,1991,6.1,1.0,False
+Nyala,1992,21.1,4.0,False
+Nyala,1997,0.0,1.0,False
+Nyala,1998,135.9,35.0,False
+Nyala,1999,20.1,9.0,False
+Nyala,2000,58.9,7.0,False
+Nyala,2001,132.1,25.0,False
+Nyala,2002,179.8,8.0,False
+Nyala,2003,179.6,26.0,False
+Nyala,2004,132.1,19.0,False
+Nyala,2005,72.1,,False
+Nyala,2006,171.5,24.0,False
+Nyala,2007,24.9,2.0,False
+Nyala,2008,7.1,4.0,False
+Nyala,2010,45.0,7.0,False
+Nyala,2011,72.1,9.0,False
+Nyala,2013,30.0,18.0,False
+Sennar,1981,55.0,153.0,True
+Sennar,1982,33.0,153.0,True
+Sennar,1983,68.0,153.0,True
+Sennar,1984,30.0,153.0,True
+Sennar,1985,72.0,153.0,True
+Sennar,1986,70.0,153.0,True
+Sennar,1987,61.0,145.0,True
+Sennar,1988,73.0,150.0,True
+Sennar,1989,83.0,153.0,True
+Sennar,1990,86.0,153.0,True
+Sennar,1991,26.9,25.0,False
+Sennar,1992,23.9,22.0,False
+Sennar,1993,0.0,3.0,False
+Sennar,1994,23.9,26.0,False
+Sennar,1995,6.1,1.0,False
+Sennar,1998,21.1,17.0,False
+Sennar,1999,5.1,17.0,False
+Sennar,2000,42.9,30.0,False
+Sennar,2001,132.1,32.0,False
+Sennar,2002,132.1,10.0,False
+Sennar,2003,132.1,32.0,False
+Sennar,2004,132.1,27.0,False
+Sennar,2005,62.2,21.0,False
+Sennar,2006,72.1,23.0,False
+Sennar,2007,132.1,18.0,False
+Sennar,2008,139.7,21.0,False
+Sennar,2009,50.0,25.0,False
+Sennar,2010,11.9,5.0,False
+Sennar,2011,62.2,4.0,False
+Sennar,2012,34.0,7.0,False
+Sennar,2013,49.0,12.0,False
+Sennar,2018,1.0,2.0,False

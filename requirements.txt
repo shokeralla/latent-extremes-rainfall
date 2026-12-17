@@ -1,0 +1,6 @@
+python>=3.10
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+# C compiler: gcc (any C99 compiler)
