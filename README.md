@@ -37,14 +37,12 @@ This package reproduces every table and figure of the manuscript from the extrac
 
 ```sh
 pip install -r requirements.txt
-sh run_all.sh            # full run, about 1.5 h on two cores
+sh run_all.sh            # full run, several hours on two cores
 QUICK=1 sh run_all.sh    # small check run (minutes); numbers differ from the paper
 ```
 `JOBS=n` sets the number of parallel simulation jobs; `THEORY=0` skips the theory checks.
 
-The published results were produced with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.0, matplotlib 3.11 and gcc 13.3
-(simulation compiled with `-O3 -march=native`). All random seeds are fixed in the code. Compiling without
-`-march=native` can change the last digits of some simulation results.
+The published results were produced with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, matplotlib 3.11 and gcc 13.3. All random seeds are fixed in the code. A rebuild in a clean environment, with the simulation compiled without `-march=native`, reproduced the published results exactly (`results/repro_check/`).
 
 ## Notes on methods
 
