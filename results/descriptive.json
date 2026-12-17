@@ -1,0 +1,232 @@
+{
+ "spearman_all": {
+  "CHIRPS-ERA5Land": 0.4,
+  "CHIRPS-IMERG": 0.73,
+  "CHIRPS-PERSIANN": 0.84,
+  "ERA5Land-IMERG": 0.48,
+  "ERA5Land-PERSIANN": 0.46,
+  "IMERG-PERSIANN": 0.78
+ },
+ "spearman_given_ge_5mm": {
+  "CHIRPS-ERA5Land": {
+   "given_first": [
+    0.17,
+    8299
+   ],
+   "given_second": [
+    0.11,
+    5162
+   ]
+  },
+  "CHIRPS-IMERG": {
+   "given_first": [
+    0.36,
+    8299
+   ],
+   "given_second": [
+    0.38,
+    7591
+   ]
+  },
+  "CHIRPS-PERSIANN": {
+   "given_first": [
+    0.44,
+    8299
+   ],
+   "given_second": [
+    0.52,
+    9516
+   ]
+  },
+  "ERA5Land-IMERG": {
+   "given_first": [
+    0.12,
+    5162
+   ],
+   "given_second": [
+    0.16,
+    7591
+   ]
+  },
+  "ERA5Land-PERSIANN": {
+   "given_first": [
+    0.13,
+    5162
+   ],
+   "given_second": [
+    0.18,
+    9516
+   ]
+  },
+  "IMERG-PERSIANN": {
+   "given_first": [
+    0.43,
+    7591
+   ],
+   "given_second": [
+    0.47,
+    9516
+   ]
+  }
+ },
+ "spearman_given_ge_20mm": {
+  "CHIRPS-ERA5Land": {
+   "given_first": [
+    0.08,
+    370
+   ],
+   "given_second": [
+    0.01,
+    267
+   ]
+  },
+  "CHIRPS-IMERG": {
+   "given_first": [
+    0.16,
+    370
+   ],
+   "given_second": [
+    0.23,
+    1474
+   ]
+  },
+  "CHIRPS-PERSIANN": {
+   "given_first": [
+    0.17,
+    370
+   ],
+   "given_second": [
+    0.27,
+    660
+   ]
+  },
+  "ERA5Land-IMERG": {
+   "given_first": [
+    0.07,
+    267
+   ],
+   "given_second": [
+    0.07,
+    1474
+   ]
+  },
+  "ERA5Land-PERSIANN": {
+   "given_first": [
+    0.08,
+    267
+   ],
+   "given_second": [
+    0.12,
+    660
+   ]
+  },
+  "IMERG-PERSIANN": {
+   "given_first": [
+    0.23,
+    1474
+   ],
+   "given_second": [
+    0.19,
+    660
+   ]
+  }
+ },
+ "annmax_same_day": {
+  "CHIRPS-ERA5Land": 0.052,
+  "CHIRPS-IMERG": 0.153,
+  "CHIRPS-PERSIANN": 0.201,
+  "ERA5Land-IMERG": 0.052,
+  "ERA5Land-PERSIANN": 0.049,
+  "IMERG-PERSIANN": 0.212
+ },
+ "annmax_median_lag_days": {
+  "CHIRPS-ERA5Land": 18.0,
+  "CHIRPS-IMERG": 17.0,
+  "CHIRPS-PERSIANN": 16.0,
+  "ERA5Land-IMERG": 18.0,
+  "ERA5Land-PERSIANN": 19.0,
+  "IMERG-PERSIANN": 15.0
+ },
+ "accumulation_annmax_corr": {
+  "1": {
+   "CHIRPS-ERA5Land": 0.08,
+   "CHIRPS-IMERG": 0.3,
+   "CHIRPS-PERSIANN": 0.34,
+   "ERA5Land-IMERG": 0.03,
+   "ERA5Land-PERSIANN": 0.12,
+   "IMERG-PERSIANN": 0.35
+  },
+  "3": {
+   "CHIRPS-ERA5Land": 0.23,
+   "CHIRPS-IMERG": 0.34,
+   "CHIRPS-PERSIANN": 0.34,
+   "ERA5Land-IMERG": 0.12,
+   "ERA5Land-PERSIANN": 0.3,
+   "IMERG-PERSIANN": 0.4
+  },
+  "5": {
+   "CHIRPS-ERA5Land": 0.19,
+   "CHIRPS-IMERG": 0.35,
+   "CHIRPS-PERSIANN": 0.41,
+   "ERA5Land-IMERG": 0.15,
+   "ERA5Land-PERSIANN": 0.35,
+   "IMERG-PERSIANN": 0.42
+  },
+  "10": {
+   "CHIRPS-ERA5Land": 0.27,
+   "CHIRPS-IMERG": 0.43,
+   "CHIRPS-PERSIANN": 0.44,
+   "ERA5Land-IMERG": 0.31,
+   "ERA5Land-PERSIANN": 0.43,
+   "IMERG-PERSIANN": 0.55
+  }
+ },
+ "gauges": {
+  "station_years": 50,
+  "stations": [
+   "El Fasher",
+   "El Obeid",
+   "Kassala",
+   "Khartoum",
+   "Nyala",
+   "Sennar"
+  ],
+  "CHIRPS": {
+   "n": 50,
+   "spearman_pooled": 0.54,
+   "p_pooled": 0.0,
+   "spearman_within_site": 0.35,
+   "p_within_site": 0.013,
+   "median_ratio_gauge_over_product": 1.92,
+   "same_wettest_year": "3/6",
+   "same_day_ge10": 0.33,
+   "pm1_ge10": 0.58,
+   "median_ratio_heavy_day": 0.16
+  },
+  "PERSIANN": {
+   "n": 38,
+   "spearman_pooled": 0.41,
+   "p_pooled": 0.011,
+   "spearman_within_site": 0.33,
+   "p_within_site": 0.045,
+   "median_ratio_gauge_over_product": 2.38,
+   "same_wettest_year": "2/6",
+   "same_day_ge10": 0.36,
+   "pm1_ge10": 0.55,
+   "median_ratio_heavy_day": 0.2
+  },
+  "ERA5Land": {
+   "n": 50,
+   "spearman_pooled": 0.32,
+   "p_pooled": 0.022,
+   "spearman_within_site": 0.09,
+   "p_within_site": 0.512,
+   "median_ratio_gauge_over_product": 2.83,
+   "same_wettest_year": "0/6",
+   "same_day_ge10": 0.11,
+   "pm1_ge10": 0.21,
+   "median_ratio_heavy_day": 0.07
+  },
+  "gauge_heavy_days": 159
+ }
+}

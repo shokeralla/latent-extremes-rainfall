@@ -1,0 +1,8 @@
+{
+ "environment": "fresh venv: Python 3.13, numpy 2.5.5, scipy 1.18.1, pandas 3.1.2; gcc -O3 without -march=native",
+ "descriptive_identical": true,
+ "application_json_differences": "all 42 differences are the field cond_Omega, added to the code after the published file was produced; every estimate, p-value and interval is identical",
+ "S1_rerank_2000_reps": "identical to published file (max abs diff 0)",
+ "S4_negv_2000_reps": "identical to published file (max abs diff 0)",
+ "unit_tests": "all pass"
+}

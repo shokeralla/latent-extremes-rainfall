@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: Identifiability of latent extremes from multiple rainfall products under measurement error"
+version: "5.1"
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: Shokeralla
+    given-names: Alshaikh A.
+    orcid: "https://orcid.org/0000-0002-1518-475X"
+    affiliation: "Al-Baha University, Saudi Arabia; University of Health Science, Sudan"
+keywords:
+  - extreme value theory
+  - tail dependence
+  - triple collocation
+  - satellite precipitation
+  - Sudan

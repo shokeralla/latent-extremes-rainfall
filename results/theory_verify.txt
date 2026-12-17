@@ -1,0 +1,4 @@
+lognormal errors, rho=0.0                  [np.float64(0.446), np.float64(0.438), np.float64(0.432)]  limit: 0.441
+lognormal errors, rho=0.6                  [np.float64(0.615), np.float64(0.594), np.float64(0.632)]  limit: 0.613
+Laplace errors, gamma>p (signal-dominated) [np.float64(0.508), np.float64(0.494), np.float64(0.485)]  limit: 0.493
+product 1 error-dominated (gamma=2<p=3)    [np.float64(0.183), np.float64(0.088), np.float64(0.06)]  limit: 0

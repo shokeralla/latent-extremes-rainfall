@@ -1,0 +1,70 @@
+{
+ "GHCN 1981-1990": {
+  "station_years": 69,
+  "complete": 50,
+  "all_zero_complete_seasons": 0,
+  "heavy_days": 234,
+  "share_heavy_in_repeated_values": 0.026,
+  "top_heavy_values": {
+   "21.0": 11,
+   "23.0": 9,
+   "30.0": 9,
+   "22.0": 9,
+   "31.0": 8
+  },
+  "share_heavy_in_values_seen_10_times": 0.047,
+  "seasons_ge100_days": 51,
+  "of_which_ge95pct_zeros": 3
+ },
+ "GHCN 1991-2024": {
+  "station_years": 162,
+  "complete": 0,
+  "all_zero_complete_seasons": 0,
+  "heavy_days": 292,
+  "share_heavy_in_repeated_values": 0.079,
+  "top_heavy_values": {
+   "132.1": 39,
+   "72.1": 23,
+   "62.2": 22,
+   "21.1": 19,
+   "59.9": 11
+  },
+  "share_heavy_in_values_seen_10_times": 0.39,
+  "seasons_ge100_days": 0,
+  "of_which_ge95pct_zeros": 0
+ },
+ "GSOD 1981-1990": {
+  "station_years": 94,
+  "complete": 0,
+  "all_zero_complete_seasons": 0,
+  "heavy_days": 97,
+  "share_heavy_in_repeated_values": 0.031,
+  "top_heavy_values": {
+   "24.9": 7,
+   "20.1": 7,
+   "21.1": 7,
+   "26.9": 5,
+   "23.9": 5
+  },
+  "share_heavy_in_values_seen_10_times": 0.0,
+  "seasons_ge100_days": 18,
+  "of_which_ge95pct_zeros": 5
+ },
+ "GSOD 1991-2024": {
+  "station_years": 327,
+  "complete": 13,
+  "all_zero_complete_seasons": 0,
+  "heavy_days": 796,
+  "share_heavy_in_repeated_values": 0.309,
+  "top_heavy_values": {
+   "62.2": 226,
+   "132.1": 60,
+   "72.1": 52,
+   "20.1": 30,
+   "21.1": 28
+  },
+  "share_heavy_in_values_seen_10_times": 0.756,
+  "seasons_ge100_days": 111,
+  "of_which_ge95pct_zeros": 29
+ }
+}

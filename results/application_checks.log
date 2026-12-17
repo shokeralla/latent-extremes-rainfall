@@ -1,0 +1,5 @@
+per-site 0.9 min p 0.001 loso p range 0.001 0.001
+per-site 0.925 min p 0.002 loso p range 0.004 0.019
+weights/floor done
+split done
+saved
